@@ -1,0 +1,290 @@
+:root {
+  --green-900: #0b3d2e;
+  --green-700: #176046;
+  --charcoal-900: #1f2428;
+  --charcoal-700: #3d454d;
+  --white: #ffffff;
+  --sand: #d0b276;
+  --bg-soft: #f6f8f7;
+  --shadow: 0 20px 50px rgba(16, 24, 40, 0.08);
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Poppins", "Montserrat", system-ui, -apple-system, sans-serif;
+  color: var(--charcoal-900);
+  background: var(--white);
+  line-height: 1.65;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(31, 36, 40, 0.08);
+}
+
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  gap: 1.5rem;
+}
+
+.brand {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--green-900);
+}
+
+.brand-tagline {
+  font-size: 0.76rem;
+  color: var(--charcoal-700);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--charcoal-900);
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--green-700);
+}
+
+.hero {
+  min-height: 78vh;
+  background:
+    linear-gradient(120deg, rgba(11, 61, 46, 0.92), rgba(11, 61, 46, 0.75)),
+    radial-gradient(circle at 20% 20%, rgba(208, 178, 118, 0.3), transparent 30%),
+    var(--green-900);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+}
+
+.hero-content {
+  padding: 5rem 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--sand);
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  font-size: 0.8rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.7rem);
+  max-width: 13ch;
+  margin-bottom: 1rem;
+}
+
+.subheadline {
+  max-width: 62ch;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  margin-bottom: 2rem;
+}
+
+.cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 0.75rem 1.2rem;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--sand);
+  color: var(--charcoal-900);
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--green-900);
+}
+
+.btn-outline {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.alt-bg {
+  background: var(--bg-soft);
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.about-panels {
+  display: grid;
+  gap: 1rem;
+}
+
+.panel,
+.card,
+.contact-form {
+  background: var(--white);
+  border: 1px solid rgba(31, 36, 40, 0.08);
+  border-radius: var(--radius);
+  padding: 1.3rem;
+  box-shadow: var(--shadow);
+}
+
+.values-wrap {
+  margin-top: 2rem;
+}
+
+.values-list,
+.benefits-list {
+  padding-left: 1.2rem;
+}
+
+.values-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.5rem 1rem;
+  list-style: disc;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.card h3 {
+  color: var(--green-900);
+}
+
+.card ul {
+  padding-left: 1.1rem;
+}
+
+.benefits-list {
+  columns: 2;
+  gap: 2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.contact-info p {
+  margin: 0.3rem 0;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid rgba(31, 36, 40, 0.18);
+  border-radius: 10px;
+  font: inherit;
+}
+
+.site-footer {
+  background: var(--charcoal-900);
+  color: var(--white);
+  padding: 1.8rem 0;
+  text-align: center;
+}
+
+.footer-brand {
+  font-weight: 800;
+  color: var(--sand);
+}
+
+@media (max-width: 950px) {
+  .two-column,
+  .cards-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 620px) {
+  .nav-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    padding: 4rem 0;
+  }
+
+  .section {
+    padding: 3.7rem 0;
+  }
+}
